@@ -34,7 +34,7 @@ jobs:
         continue-on-error: true
         with:
           card: stats
-          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&locale=tr&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee&border_color=1e293b
+          options: username=${{ github.repository_owner }}&show_icons=true&include_all_commits=true&hide_rank=true&locale=tr&bg_color=0b1220&title_color=22d3ee&text_color=cbd5e1&icon_color=22d3ee&border_color=1e293b
           path: assets/stats.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
