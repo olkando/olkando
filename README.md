@@ -101,6 +101,8 @@
 ## Son aktiviteler
 
 <!--START_SECTION:activity-->
+1. 🚀 Published release [Nobetto 1.1.1](https://github.com/olkando/nobetto/releases/tag/v1.1.1) in [olkando/nobetto](https://github.com/olkando/nobetto)
+2. 🚀 Published release [Nobetto 1.1.0](https://github.com/olkando/nobetto/releases/tag/v1.1.0) in [olkando/nobetto](https://github.com/olkando/nobetto)
 <!--END_SECTION:activity-->
 
 ## Katkılar
