@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="OLKANDO: BT altyapı operasyonları ve otomasyon, full-stack geliştirici, bağımsız ürünler" width="100%" />
+<img src="./assets/banner.svg" alt="OLKANDO: BT altyapı operasyonları ve otomasyon, full-stack geliştirici, mobil ve web ürünleri" width="100%" />
 
 **Gündüz kurumsal BT altyapısı, akşam kendi ürünlerim.**<br />
 Üç mağazada yayında uygulamalar, 17'den fazla özgün tarayıcı oyunu ve açık kaynak araçlar.
@@ -63,6 +63,19 @@
 - **Yolla:** croc tabanlı, uçtan uca şifreli dosya aktarımı.
 - **PDF araçları:** Stirling-PDF kurulumu.
 
+## Altyapı ve operasyon
+
+| Alan | Detay |
+| --- | --- |
+| **Sunucu** | Linux, Plesk, nginx + Apache, PHP-FPM; PHP 8.2–8.5 aynı sunucuda yan yana |
+| **Otomasyon** | 20'den fazla zamanlanmış görev: yedekleme, kur çekme, hatırlatma, günlük işleme, servis bekçisi |
+| **Uç nokta** | Windows ve macOS filoları; PowerShell ile donanım, yazılım ve güvenlik envanteri |
+| **Yayın** | EAS Build, App Store Connect ve Google Play API betikleri; Chrome Web Store'a API ile yükleme |
+| **DNS ve ağ** | Cloudflare DNS, RDAP/WHOIS, RIPE |
+| **Arama motorları** | Search Console, Bing, Yandex, IndexNow; yapısal veri (JSON-LD) |
+| **Entegrasyon** | Microsoft Graph ve Microsoft 365 girişi, Claude API, TCMB, YouTube |
+| **Test** | PHPUnit ve Puppeteer ile tarayıcı testi |
+
 ## Kullandıklarım
 
 **Backend ve veri**
@@ -90,6 +103,7 @@
 
 ![Linux](https://img.shields.io/badge/Linux-0b1220?style=flat-square&logo=linux&logoColor=22d3ee)
 ![nginx](https://img.shields.io/badge/nginx-0b1220?style=flat-square&logo=nginx&logoColor=22d3ee)
+![Apache](https://img.shields.io/badge/Apache-0b1220?style=flat-square&logo=apache&logoColor=22d3ee)
 ![Plesk](https://img.shields.io/badge/Plesk-0b1220?style=flat-square&logo=plesk&logoColor=22d3ee)
 ![Docker](https://img.shields.io/badge/Docker-0b1220?style=flat-square&logo=docker&logoColor=22d3ee)
 ![Bash](https://img.shields.io/badge/Bash-0b1220?style=flat-square&logo=gnubash&logoColor=22d3ee)
