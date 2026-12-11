@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="OLKANDO: BT altyapı operasyonları ve otomasyon, full-stack geliştirici, mobil ve web ürünleri" width="100%" />
+<img src="./assets/banner.svg" alt="OLKANDO: BT altyapı operasyonları ve otomasyon, full-stack geliştirici, iOS, Android ve web ürünleri" width="100%" />
 
 **Gündüz kurumsal BT altyapısı, akşam kendi ürünlerim.**<br />
 Üç mağazada yayında uygulamalar, 17'den fazla özgün tarayıcı oyunu ve açık kaynak araçlar.
