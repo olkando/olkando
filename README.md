@@ -22,6 +22,8 @@
 - Fikirden mağazaya kadar tüm süreci kendim yürütüyorum: geliştirme, test, sunucu, yayın otomasyonu.
 - İstanbul, Türkiye
 
+<img src="./assets/divider.svg" alt="" width="100%" />
+
 ## Öne çıkanlar
 
 - **3 mağazada 7 yayın:** App Store, Google Play ve Chrome Web Store.
@@ -30,6 +32,8 @@
 - **15 yıllık blog:** kendi yazdığım statik site üreticisinde, 136 yazı.
 - **iOS ve Android ana ekran widget'ı:** tek React Native projesinden.
 - **340 otomatik testli** Laravel uygulaması.
+
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Mobil uygulamalar
 
@@ -63,6 +67,8 @@
 - [**OLDOvisio**](https://visio.olkando.com/)**:** draw.io tabanlı şema çizimi.
 - [**Yolla**](https://yolla.olkando.com/)**:** croc tabanlı, uçtan uca şifreli dosya aktarımı.
 - [**PDF araçları**](https://pdf.olkando.com/)**:** Stirling-PDF kurulumu.
+
+<img src="./assets/divider.svg" alt="" width="100%" />
 
 ## Altyapı ve operasyon
 
@@ -113,6 +119,8 @@
 ![Cloudflare](https://img.shields.io/badge/Cloudflare-0b1220?style=flat-square&logo=cloudflare&logoColor=22d3ee)
 ![Claude Code](https://img.shields.io/badge/Claude%20Code-0b1220?style=flat-square&logo=claude&logoColor=22d3ee)
 
+<img src="./assets/divider.svg" alt="" width="100%" />
+
 ## Son aktiviteler
 
 <!--START_SECTION:activity-->
@@ -134,3 +142,5 @@
 <sub>Bu sayfa GitHub Actions ile günde dört kez kendini günceller.</sub>
 
 </div>
+
+<img src="./assets/footer.svg" alt="Bir işi iki kez yaptıysam, üçüncüsünü script yapar." width="100%" />
