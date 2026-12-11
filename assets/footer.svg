@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 220" width="1200" height="220" role="img" aria-label="Bir işi iki kez yaptıysam, üçüncüsünü script yapar.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0f2a3a"/>
+    </linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#22d3ee" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="clip">
+      <rect width="1200" height="220" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+  </style>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="220" fill="url(#bg)"/>
+    <rect width="1200" height="220" fill="url(#grid)"/>
+    <path fill="#22d3ee" fill-opacity="0.10" d="M0 175 Q150 145 300 175 T600 175 T900 175 T1200 175 T1500 175 T1800 175 V220 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-600 0" dur="9s" repeatCount="indefinite"/>
+    </path>
+    <path fill="#22d3ee" fill-opacity="0.16" d="M0 190 Q150 168 300 190 T600 190 T900 190 T1200 190 T1500 190 T1800 190 V220 H0 Z">
+      <animateTransform attributeName="transform" type="translate" from="-600 0" to="0 0" dur="13s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <text x="600" y="70" text-anchor="middle" class="mono" font-size="20" fill="#64748b">$ cat motto.txt</text>
+  <text x="600" y="118" text-anchor="middle" class="mono" font-size="30" font-weight="700" fill="#f1f5f9">Bir işi iki kez yaptıysam, üçüncüsünü script yapar.</text>
+  <text x="600" y="152" text-anchor="middle" class="mono" font-size="16" fill="#22d3ee">olkando.com</text>
+</svg>
