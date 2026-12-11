@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/banner.svg" alt="OLKANDO: full-stack geliştirici, indie maker, BT altyapı ve otomasyon" width="100%" />
+<img src="./assets/banner.svg" alt="OLKANDO: BT altyapı operasyonları ve otomasyon, full-stack geliştirici, bağımsız ürünler" width="100%" />
 
 **Gündüz kurumsal BT altyapısı, akşam kendi ürünlerim.**<br />
 Üç mağazada yayında uygulamalar, 17'den fazla özgün tarayıcı oyunu ve açık kaynak araçlar.
@@ -17,7 +17,7 @@
 
 ## Hakkımda
 
-- Kurumsal BT altyapısı, uç nokta yönetimi ve otomasyon üzerine çalışıyorum: Microsoft 365, macOS ve Windows filoları, PowerShell ve Bash.
+- Kurumsal BT altyapı operasyonları, uç nokta yönetimi ve otomasyon üzerine çalışıyorum: Microsoft 365, macOS ve Windows filoları, PowerShell ve Bash.
 - Boş zamanımda web ve mobil ürünler geliştirip yayınlıyorum: PHP ve Laravel, React Native, JavaScript.
 - Fikirden mağazaya kadar tüm süreci kendim yürütüyorum: geliştirme, test, sunucu, yayın otomasyonu.
 - İstanbul, Türkiye
