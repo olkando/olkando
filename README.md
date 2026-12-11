@@ -7,6 +7,7 @@
 
 [![olkando.com](https://img.shields.io/badge/olkando.com-0b1220?style=for-the-badge&logo=googlechrome&logoColor=22d3ee)](https://olkando.com/)
 [![YesThisGame](https://img.shields.io/badge/YesThisGame-0b1220?style=for-the-badge&logo=chromewebstore&logoColor=22d3ee)](https://yesthisgame.com/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=22d3ee)](https://www.linkedin.com/in/olkan)
 
 ![Yayında](https://img.shields.io/badge/Yay%C4%B1nda-3%20ma%C4%9Fazada%207%20%C3%BCr%C3%BCn-0e7490?style=flat-square&labelColor=0b1220)
 ![Oyun](https://img.shields.io/badge/Oyun-17%2B%20%C3%B6zg%C3%BCn-0e7490?style=flat-square&labelColor=0b1220)
