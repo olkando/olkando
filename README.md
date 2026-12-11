@@ -24,12 +24,12 @@
 
 ## Öne çıkanlar
 
-- **3 mağazada 7 yayın:** App Store'da 2, Google Play'de 4 uygulama ve Chrome Web Store'da 1 eklenti; oyun eklentileri bu sayının dışında.
-- **17'den fazla özgün tarayıcı oyunu:** HTML5 ve three.js ile; eklentilerden biri 4.000 kullanıcıya ulaştı.
-- **Kendi analitik sistemim:** Yaklaşık 43 bin satır PHP, 18 site tek panelde; canlı trafik, bot ayrımı ve hata izleme.
-- **15 yıllık blog:** WordPress'ten sıfırdan yazdığım statik site üreticisine taşındı; 136 yazı yayında.
-- **Tek kod tabanından iki platform:** React Native ile hem iOS hem Android ana ekran widget'ı.
-- **Test odaklı geliştirme:** Yaklaşık 340 otomatik testi olan Laravel tabanlı finans uygulaması.
+- **3 mağazada 7 yayın:** App Store, Google Play ve Chrome Web Store.
+- **17'den fazla özgün tarayıcı oyunu;** bir eklenti 4.000 kullanıcıda.
+- **Kendi analitik sistemim:** 43 bin satır PHP, 18 site tek panelde.
+- **15 yıllık blog:** kendi yazdığım statik site üreticisinde, 136 yazı.
+- **iOS ve Android ana ekran widget'ı:** tek React Native projesinden.
+- **340 otomatik testli** Laravel uygulaması.
 
 ## Mobil uygulamalar
 
@@ -44,12 +44,13 @@
 
 | Ürün | Ne yapar | Teknoloji |
 | --- | --- | --- |
-| [**Nobetto**](https://github.com/olkando/nobetto) | "Bugün kim nöbette?" panosu; tarayıcıdan kurulum, Microsoft 365 girişi | React 19 · PHP · SQLite · Docker |
-| **Runbook Defteri** | BT ekipleri için girişsiz runbook | PHP · SQLite |
-| **Cihaz Envanter Toplama** | Cihazda hiçbir ayarı değiştirmeden Windows donanım, yazılım ve güvenlik envanteri çıkarır | PowerShell · PHP |
-| **Apple Servis Tanılama** | Apple sunucularına erişimi ve hızı tarayıcıdan ölçer | JavaScript |
-| **SSL, WHOIS, IP ve parola araçları** | Dört ayrı çevrimiçi araç | PHP · JavaScript · Tailwind |
-| **Blog ve içerik yönetim sistemi** | Statik sayfa üreten özel altyapı | PHP · MySQL |
+| [**Nobetto**](https://oncall.olkando.com/) | "Bugün kim nöbette?" panosu; açık kaynak ([kod](https://github.com/olkando/nobetto)) | React 19 · PHP · SQLite · Docker |
+| [**Multi TV**](https://multitv.olkando.com/) | Canlı haber kanallarını yan yana izletir | JavaScript · PHP · MySQL |
+| [**Runbook Defteri**](https://www.olkando.com/labs/runbook/) | BT ekipleri için girişsiz runbook | PHP · SQLite |
+| [**Cihaz Envanter Toplama**](https://www.olkando.com/labs/envanter/) | Windows donanım, yazılım ve güvenlik envanteri | PowerShell · PHP |
+| [**Apple Servis Tanılama**](https://www.olkando.com/labs/apple-status.html) | Apple sunucularına erişimi ve hızı ölçer | JavaScript |
+| [**SSL Kontrol**](https://sslx.olkando.com/) · [**WHOIS**](https://whois.olkando.com/) · [**IP**](https://ip.olkando.com/) · [**Parola**](https://pass.olkando.com/) | Dört ayrı çevrimiçi araç | PHP · JavaScript · Tailwind |
+| [**Blog**](https://www.olkando.com/) | Statik sayfa üreten özel içerik yönetim sistemi | PHP · MySQL |
 | **Ziyaretçi analitiği paneli** | Canlı trafik, bot ayrımı ve hata izleme | PHP · MySQL |
 
 ## Oyunlar
@@ -58,16 +59,16 @@
 
 ## Açık kaynak uyarlamaları
 
-- **OLDOtools:** IT Tools'un Türkçeleştirilmiş sürümü, 80'den fazla araç.
-- **OLDOvisio:** draw.io tabanlı şema çizimi.
-- **Yolla:** croc tabanlı, uçtan uca şifreli dosya aktarımı.
-- **PDF araçları:** Stirling-PDF kurulumu.
+- [**OLDOtools**](https://tools.olkando.com/)**:** IT Tools'un Türkçeleştirilmiş sürümü, 80'den fazla araç.
+- [**OLDOvisio**](https://visio.olkando.com/)**:** draw.io tabanlı şema çizimi.
+- [**Yolla**](https://yolla.olkando.com/)**:** croc tabanlı, uçtan uca şifreli dosya aktarımı.
+- [**PDF araçları**](https://pdf.olkando.com/)**:** Stirling-PDF kurulumu.
 
 ## Altyapı ve operasyon
 
 | Alan | Detay |
 | --- | --- |
-| **Sunucu** | Linux, Plesk, nginx + Apache, PHP-FPM; PHP 8.2–8.5 aynı sunucuda yan yana |
+| **Sunucu** | Linux, Plesk, nginx + Apache, PHP-FPM, PHP 8.2–8.5 |
 | **Otomasyon** | 20'den fazla zamanlanmış görev: yedekleme, kur çekme, hatırlatma, günlük işleme, servis bekçisi |
 | **Uç nokta** | Windows ve macOS filoları; PowerShell ile donanım, yazılım ve güvenlik envanteri |
 | **Yayın** | EAS Build, App Store Connect ve Google Play API betikleri; Chrome Web Store'a API ile yükleme |
